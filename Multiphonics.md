@@ -2,7 +2,7 @@
  
 `x:xox|xooo`
 
-[video](https://drive.google.com/file/d/1aKgMwHUDeCBnkhY60Irjs-gYRhlvOpWa/view?usp=sharing)
+[![A + B](https://i.imgur.com/LdA6Xpl.png)](https://drive.google.com/file/d/1aKgMwHUDeCBnkhY60Irjs-gYRhlvOpWa/view?usp=sharing)
 
 # Multiphonic B
 
