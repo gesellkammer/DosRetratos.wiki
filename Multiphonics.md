@@ -2,7 +2,7 @@
  
 `x:xox|xooo`
 
-[video](suona-crossfingering-Sib-Multiphonics-A-B.mp4)
+[video](https://drive.google.com/file/d/1aKgMwHUDeCBnkhY60Irjs-gYRhlvOpWa/view?usp=sharing)
 
 # Multiphonic B
 
